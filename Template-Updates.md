@@ -8,6 +8,7 @@ Update of a template to PrimeReact 5 brings the following changes;
 * CSS Widgets page
 
 ## 16 Nov - 20 Nov 2020 
+* Diamond (NEW)
 * Roma (IN PROGRESS)
 * Babylon (IN PROGRESS)
 
