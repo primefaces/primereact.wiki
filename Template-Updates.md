@@ -11,15 +11,15 @@ Update of a template to PrimeReact 5 brings the following changes;
 * Roma (IN PROGRESS)
 * Babylon (IN PROGRESS)
 
-##   23 Nov - 27 Nov 2020
- * Ultima  
+## 23 Nov - 27 Nov 2020 
+* Ultima  
 
 ## 30 Nov - 04 Dec 2020 
 * Avalon 
- * Serenity  
+* Serenity  
 
 ##   07 Dec - 11 Dec 2020
- * Sapphire
+* Sapphire
 
 ## 14 Dec - 18 Dec 2020
 * Apollo
