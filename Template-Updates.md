@@ -9,7 +9,7 @@ Update of a template to PrimeReact 5 brings the following changes;
 
 ## 16 Nov - 20 Nov 2020 
 * Roma (IN PROGRESS)
- * Babylon (IN PROGRESS)
+* Babylon (IN PROGRESS)
 
 ##   23 Nov - 27 Nov 2020
  * Ultima  
