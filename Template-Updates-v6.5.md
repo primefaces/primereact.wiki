@@ -8,10 +8,10 @@ Update of a template to PrimeReact 6.5 and React 17 brings the following changes
 * Ultima
 * Sapphire
 * Serenity
-
-## 13 September - 17 September 2021
 * Babylon
 * Avalon
 * Apollo
 * Roma
 * Sigma
+
+## 13 September - 17 September 2021
