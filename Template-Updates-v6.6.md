@@ -12,4 +12,3 @@ Update of a template to PrimeReact 6.6 and React 17 brings the following changes
 * Avalon
 * Apollo
 * Roma
-* Sigma
