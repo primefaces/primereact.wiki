@@ -1,4 +1,4 @@
-Update of a template to PrimeReact 6.5 and React 17 brings the following changes;
+Update of a template to PrimeReact 6.6 and React 17 brings the following changes;
 
 * Styles of new PrimeReact components
 
