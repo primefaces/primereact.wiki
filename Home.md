@@ -1,1 +1,1 @@
-Welcome to the primereact wiki!
+Welcome to PrimeReact Wiki!
