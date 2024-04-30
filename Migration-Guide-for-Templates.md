@@ -1,6 +1,6 @@
 **This guide covers updating templates up to version 10.x, next major version of PrimeReact will have a new theming system.**
 
-Migration an application template to a newer version of PrimeVue requires updating the PrimeReact version and the designer folder to align the theme.
+Migration an application template to a newer version of PrimeReact requires updating the PrimeReact version and the designer folder to align the theme.
 
 ### 1) PrimeReact Version
 
