@@ -4,7 +4,7 @@ Migration an application template to a newer version of PrimeReact requires upda
 
 ### 1) PrimeReact Version
 
-Open package.json and update the PrimeVue dependency.
+Open package.json and update the PrimeReact dependency.
 
 ```
 "primereact": "x.y.z"
@@ -33,4 +33,4 @@ If you receive compilation errors, it may be due to missing SASS variables. In t
 
 ### 4) Support
 
-Visit the PrimeVue Templates [Forum](https://github.com/orgs/primefaces/discussions/categories/primereact-templates) to create a ticket for assistance.
+Visit the PrimeReact Templates [Forum](https://github.com/orgs/primefaces/discussions/categories/primereact-templates) to create a ticket for assistance.
